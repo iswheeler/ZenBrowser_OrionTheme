@@ -6,7 +6,6 @@
 .tabbrowser-tab:not([pinned="true"]), #tabbrowser-arrowscrollbox-periphery {
     /* Make tabs shorter (#tabbrowser-arrowscrollbox-periphery is the "New Tab" button) */
     --tab-min-height: 31px !important;
-    
 }
 
 .tabbrowser-tab:not([pinned="true"]) .tab-background:is([selected], [multiselected]) {
@@ -68,15 +67,12 @@
 
 .tabbrowser-tab[pinned="true"] .tab-background:not([selected], [multiselected]) {
     background-color: transparent !important;
-/*     transition: background-color 0.3s !important; */
 }
 
 .tabbrowser-tab[pinned="true"]:hover .tab-background:not([selected], [multiselected]) {
     background: linear-gradient(to top, rgba(255, 171, 109, 0.21),rgba(210, 175, 155, 0) 100%) !important;
-/*     transition: background-color 0s !important; */
 
 }
-/* tabbrowser-tab[pinned="true"] .tab-background:is([selected], [multiselected])::after { */
 
 .tabbrowser-tab[pinned="true"] .tab-background:is([selected], [multiselected]) {
     margin: 0 !important;
@@ -96,7 +92,6 @@
     height: 3px !important;
     border-radius: 0 !important;
     position: absolute !important;
-/*     margin-top: auto !important; */
     bottom: 0;
     box-shadow: 0px 0px 5px 1.5px #ff6000 !important;
     margin: 0 !important;
@@ -109,12 +104,10 @@
 */
 
 .zen-current-workspace-indicator:before {
-/*     background: transparent !important; */
     border-radius: 2px !important;
 }
 
 #tabbrowser-arrowscrollbox-periphery:hover .zen-current-workspace-indicator:before {
-/*     background: transparent !important; */
     border-radius: 2px !important;
     background: linear-gradient(to right, rgba(255, 108, 0, 0.45),rgba(210, 175, 155, 0) 100%) !important;
 }
@@ -147,18 +140,12 @@
 
 /*
 ================== BROWSER STYLING ==================
-
 */
 #tabbrowser-tabbox {
-/*     border: 1px solid rgba(255, 216, 187, 0.4) !important;  Old glowing border*/
     border: 2px solid rgba(20,20,20, 0.9) !important;
     box-shadow: 0px 0px 7px 2px rgba(0,0,0,0.2) !important;
-/*     box-shadow: 0px 0px 7px 2px rgba(255,96,0,0.1) !important; */
 }
 #browser {
     background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADsAAAA7CAYAAADFJfKzAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAgklEQVRoge3YsRHCQBAEQUTJVf4REQ2mAhAORMAbr/lu57yrGne36/06HovYv/cc+POY9d9zxJO7EFsltkpsldgqsVViq8RWia1aKvY3y4zeoab8Z4OqElsltkpsldgqsVViq8RWia1aKtYG9Scb1AzEVomtElsltkpsldgqsVViqz689QxjNmwOqQAAAABJRU5ErkJggg==) !important;
     
 }
-
-/* TODO: Add a marquee to tab titles as I'm hovering over them */
-/* TODO: Add a custom background with alternating random squares? Or maybe a grid pattern*/
