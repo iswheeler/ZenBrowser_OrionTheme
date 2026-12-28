@@ -1,0 +1,164 @@
+
+/*
+================== UNPINNED TABS STYLING ==================
+*/
+
+.tabbrowser-tab:not([pinned="true"]), #tabbrowser-arrowscrollbox-periphery {
+    /* Make tabs shorter (#tabbrowser-arrowscrollbox-periphery is the "New Tab" button) */
+    --tab-min-height: 31px !important;
+    
+}
+
+.tabbrowser-tab:not([pinned="true"]) .tab-background:is([selected], [multiselected]) {
+    /* Active tab orange gradient background */
+    background-color: var(--tab-background-color-selected);
+    background: linear-gradient(to right, rgba(255, 108, 0, 0.45),rgba(210, 175, 155, 0) 100%) !important;
+    outline-color: var(--tab-border-color-selected);
+    box-shadow: var(--tab-box-shadow-selected);
+
+    border-radius: 4px !important;
+
+}
+
+.tabbrowser-tab:not([pinned="true"]) .tabbrowser-tab[zen-essential="true"] {
+  {
+    --tab-background-color-selected: light-dark(rgba(255, 255, 255, 0.74), rgba(255, 255, 255, 0.13));
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 4px !important;
+  }
+}
+
+.tabbrowser-tab:not([pinned="true"]):hover > .tab-stack > .tab-background:not([selected], [multiselected]), #tabs-newtab-button:hover, #tabs-newtab-button[in-urlbar="true"] {
+    /* Hovered tab orange gradient background */
+    background: linear-gradient(to right, rgba(255, 171, 109, 0.21),rgba(210, 175, 155, 0) 100%) !important;
+    border-radius: 4px !important;
+    opacity: 1 !important;
+    position: relative;
+
+}
+
+.tabbrowser-tab:not([pinned="true"]) .tab-background:is([selected], [multiselected]):before {
+    /* Active tab orange bright spot */
+    content: ".";
+    color: transparent;
+    background: #ffead8;
+    position: absolute !important;
+    left: 0px;
+    height: calc(100% - 4.5px);
+    width: 4px;
+    box-shadow: 0px 0px 7px 2px #ff6000;
+}
+
+/*
+================== PINNED TABS STYLING ==================
+*/
+
+.zen-essentials-container {
+    /* Prevent pinned tab container from cutting off the stripe */
+    padding-bottom: 9px !important;
+}
+
+.tabbrowser-tab[pinned="true"] {
+    height: 40px !important;
+}
+
+.tabbrowser-tab[pinned="true"] .tab-background {
+    border-radius: 2px !important;
+}
+
+.tabbrowser-tab[pinned="true"] .tab-background:not([selected], [multiselected]) {
+    background-color: transparent !important;
+/*     transition: background-color 0.3s !important; */
+}
+
+.tabbrowser-tab[pinned="true"]:hover .tab-background:not([selected], [multiselected]) {
+    background: linear-gradient(to top, rgba(255, 171, 109, 0.21),rgba(210, 175, 155, 0) 100%) !important;
+/*     transition: background-color 0s !important; */
+
+}
+/* tabbrowser-tab[pinned="true"] .tab-background:is([selected], [multiselected])::after { */
+
+.tabbrowser-tab[pinned="true"] .tab-background:is([selected], [multiselected]) {
+    margin: 0 !important;
+    border-radius: 0 !important;
+    background: linear-gradient(to top, rgba(255, 108, 0, 0.45),rgba(210, 175, 155, 0) 100%) !important;
+    padding: none !important;
+    overflow: visible !important;
+}
+
+.tabbrowser-tab[pinned="true"] .tab-background:is([selected], [multiselected])::after {
+    /* Hide original outline */
+    display: none !important;
+}
+
+.tabbrowser-tab[pinned="true"] .tab-background:is([selected], [multiselected])::before {
+    background: #ffead8 !important;
+    height: 3px !important;
+    border-radius: 0 !important;
+    position: absolute !important;
+/*     margin-top: auto !important; */
+    bottom: 0;
+    box-shadow: 0px 0px 5px 1.5px #ff6000 !important;
+    margin: 0 !important;
+    margin-top: auto !important;
+    
+}
+
+/*
+================== WORKSPACE NAME STYLING ==================
+*/
+
+.zen-current-workspace-indicator:before {
+/*     background: transparent !important; */
+    border-radius: 2px !important;
+}
+
+#tabbrowser-arrowscrollbox-periphery:hover .zen-current-workspace-indicator:before {
+/*     background: transparent !important; */
+    border-radius: 2px !important;
+    background: linear-gradient(to right, rgba(255, 108, 0, 0.45),rgba(210, 175, 155, 0) 100%) !important;
+}
+
+.pinned-tabs-container-separator {
+    height: 10px !important;
+}
+
+/*
+================== URL BAR STYLING ==================
+*/
+#urlbar[open] .urlbar-background {
+    border-radius: 2px !important;
+    border: 1px solid rgba(255, 216, 187, 0.7) !important;
+    box-shadow: 0px 0px 7px 2px rgba(255,96,0,0.4) !important;
+    background: rgba(0, 0, 0, 0.75) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+#urlbar[open] #urlbar-results .urlbarView-row[selected] {
+    background: linear-gradient(to right, rgba(255, 108, 0, 0.45),rgba(210, 175, 155, 0) 100%) !important;
+    border-radius: 2px !important;
+}
+
+#urlbar:not([open]) .urlbar-background {
+    border-radius: 2px !important;
+    background: rgba(0,0,0,0.3) !important;
+    border: 1px solid rgba(255, 216, 187, 0.2) !important;
+}
+
+/*
+================== BROWSER STYLING ==================
+
+*/
+#tabbrowser-tabbox {
+/*     border: 1px solid rgba(255, 216, 187, 0.4) !important;  Old glowing border*/
+    border: 2px solid rgba(20,20,20, 0.9) !important;
+    box-shadow: 0px 0px 7px 2px rgba(0,0,0,0.2) !important;
+/*     box-shadow: 0px 0px 7px 2px rgba(255,96,0,0.1) !important; */
+}
+#browser {
+    background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADsAAAA7CAYAAADFJfKzAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAgklEQVRoge3YsRHCQBAEQUTJVf4REQ2mAhAORMAbr/lu57yrGne36/06HovYv/cc+POY9d9zxJO7EFsltkpsldgqsVViq8RWia1aKvY3y4zeoab8Z4OqElsltkpsldgqsVViq8RWia1aKtYG9Scb1AzEVomtElsltkpsldgqsVViqz689QxjNmwOqQAAAABJRU5ErkJggg==) !important;
+    
+}
+
+/* TODO: Add a marquee to tab titles as I'm hovering over them */
+/* TODO: Add a custom background with alternating random squares? Or maybe a grid pattern*/
