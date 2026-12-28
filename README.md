@@ -5,7 +5,7 @@
 </picture>
 
 ## Intro
-I recently discovered the joy of [userChrome.css]([https://support.mozilla.org/en-US/kb/contributors-guide-firefox-advanced-customization](https://docs.zen-browser.app/guides/live-editing)) in Firefox: it's a CSS stylesheet that applies to the browser's UI elements instead of whatever website you're looking at. Very nifty!
+I recently discovered the joy of [userChrome.css](https://docs.zen-browser.app/guides/live-editing) in Firefox: it's a CSS stylesheet that applies to the browser's UI elements instead of whatever website you're looking at. Very nifty!
 
 I use Zen Browser, so after playing around with the styling for a minute I ended up on a result I'm pretty happy with. I hope you like it too!
 
